@@ -47,4 +47,4 @@ Contributions to this project are welcome! The easiest way to contribute is by a
 
 ## License
 
-This project is licensed under the [MIT](LICENSE) License.
+This project is licensed under the [MITNC-1.0](LICENSE) License.

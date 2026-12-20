@@ -46,4 +46,4 @@ Windows 用户可以直接从 [Releases](https://github.com/fbhou/HBRTGWSimulato
 
 ## 许可证
 
-本项目采用 [MIT](LICENSE) 许可证。
+本项目采用 [MITNC-1.0](LICENSE) 许可证。

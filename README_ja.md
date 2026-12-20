@@ -47,4 +47,4 @@ Windowsユーザーは、[Releases](https://github.com/fbhou/HBRTGWSimulator/rel
 
 ## ライセンス
 
-このプロジェクトは [MIT](LICENSE) ライセンスの下で公開されています。
+このプロジェクトは [MITNC-1.0](LICENSE) ライセンスの下で公開されています。
